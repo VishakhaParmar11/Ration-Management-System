@@ -1,0 +1,1 @@
+A web-based Ration Management System developed using PHP, MySQL, Bootstrap, HTML, CSS, and JavaScript. This system helps manage ration shops, stock, cardholders, and ration distribution efficiently. It provides an easy-to-use dashboard for administrators and shopkeepers to monitor daily operations, manage records, and maintain transparency in the public distribution system.
